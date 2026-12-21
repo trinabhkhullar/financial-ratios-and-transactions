@@ -1,6 +1,6 @@
-# Day 1 | Testing financial prompts
+# Financial Ratios and Transaction Classification
 
-[AI Lab index](https://github.com/trinabhkhullar/mba-applied-finance-ai-lab) · [Next day](https://github.com/trinabhkhullar/Day-02-Advanced-Prompting)
+[All projects](https://github.com/trinabhkhullar/trinabhkhullar) · [Next project](https://github.com/trinabhkhullar/working-capital-credit-analysis)
 
 Run `python FinAssist-AI/app.py` to reproduce 22 synthetic cases. Use `python FinAssist-AI/app.py --case F07` to inspect an unexplained credit. The [comparison protocol](FinAssist-AI/prompt_log.md) is ready for live tests.
 
@@ -22,8 +22,8 @@ How much does a clearer prompt improve financial classifications? Compare the sa
 
 The [reference cases](FinAssist-AI/test_results.csv) provide expected answers. Model comparisons and the personal reflection remain open. Record real prompt versions and failures in the [comparison log](comparison.csv). For each verified claim, save the supporting formula or primary source. Finish with a 100-word personal reflection on responsible AI use.
 
-## Automated checks
+---
 
-Run `python -B check.py` from the repository root with Python 3.10–3.15. GitHub Actions runs the same checks on pushes and pull requests to main. Review each file before publishing. Keep credentials, student identifiers, workbooks and private submissions outside the repository.
+Review each file before publishing. Keep credentials, student identifiers, workbooks and private submissions outside the repository.
 
 Part of Trinabh Khullar’s Applied Finance AI Lab. AI assisted with code and documentation.
